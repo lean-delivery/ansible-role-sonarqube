@@ -258,7 +258,7 @@
 - name: Restore profiles block
   when:
     - sonar_restore_profiles | bool
-    - sonar_profile_names_list | difference(sonar_profile_names_list_initial) | length
+    - sonar_profile_names_list | difference(sonar_profile_names_list_initial) | length > 0
   block:
     - name: Copy profiles to profiles directory
       ansible.builtin.copy:
