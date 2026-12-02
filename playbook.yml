@@ -1,0 +1,17 @@
+---
+- name: Install SonarQube
+  hosts: localhost
+  roles:
+    - role: lean_delivery.java
+      java_major_version: 21
+      java_distribution: zulu
+    - role: ansible-role-sonarqube
+      sonar_proxy_type:
+      sonar_db:
+        type: H2
+        port:
+        host:
+        name:
+        user:
+        password:
+        options:
