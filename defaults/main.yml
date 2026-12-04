@@ -221,7 +221,7 @@ text_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.38.0.10279
                 {% endif %}"
 
 dotnet_pversion: "{% if sonar_version is version(\"26.1\", \">=\") %}10.38.0.16364\
-                  {% elif sonar_version is version(\"24.12\", \">=\") %}10.36.0.15337\
+                  {% elif sonar_version is version(\"24.12\", \">=\") %}10.35.0.4138\
                   {% elif sonar_version is version(\"9.6\", \">=\") %}10.2.0.105762\
                   {% else %}9.0.0.68202\
                   {% endif %}"
