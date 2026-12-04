@@ -39,6 +39,7 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
   sonar-latest:
+    if: false
     needs: lint
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -59,6 +60,7 @@ jobs:
         run: molecule test -s default
 
   sonar-java21:
+    if: false
     needs: lint
     strategy:
       matrix:
@@ -86,6 +88,7 @@ jobs:
           SONAR_VERSION: ${{ matrix.sonar_version }}
 
   ubuntu1804-sonar:
+    if: false
     needs: lint
     strategy:
       matrix:
@@ -120,6 +123,7 @@ jobs:
           SONAR_VERSION: ${{ matrix.sonar_version }}
 
   ubuntu1804-sonar-7:
+    if: false
     needs: lint
     strategy:
       matrix:

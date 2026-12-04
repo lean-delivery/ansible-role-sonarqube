@@ -11,6 +11,26 @@ env:
   ANSIBLE_FORCE_COLOR: 1
 jobs:
   sonarqube:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - sonar_version: '26.2.0.119303'
+            java_major_version: 21
+          - sonar_version: '26.1.0.118079'
+            java_major_version: 21
+          - sonar_version: '25.12.0.117093'
+            java_major_version: 17
+          - sonar_version: '24.12.0.100206'
+            java_major_version: 17
+          - sonar_version: '10.7.0.96327'
+            java_major_version: 17
+          - sonar_version: '9.9.8.100196'
+            java_major_version: 17
+          - sonar_version: '8.9.10.61524'
+            java_major_version: 17
+          - sonar_version: '7.9.6'
+            java_major_version: 11
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -28,6 +48,8 @@ jobs:
       - name: Run playbook
         run: |
           cd ..
-          ansible-playbook ansible-role-sonarqube/playbook.yml
+          ansible-playbook ansible-role-sonarqube/playbook.yml \
+            -e sonar_version=${{ matrix.sonar_version }} \
+            -e java_major_version=${{ matrix.java_major_version }}
       - name: Verify SonarQube
         run: curl -fsS http://localhost:9000/api/system/status
