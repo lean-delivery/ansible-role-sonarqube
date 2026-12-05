@@ -196,7 +196,9 @@ php_pversion: "{% if sonar_version is version(\"26.1\", \">=\") %}4.3.0.27406\
                {% else %}0.0.0\
                {% endif %}"
 
-jacoco_pversion: 1.5.0.5174
+jacoco_pversion: "{% if sonar_version is version(\"26.1\", \">=\") %}1.7.0.5925\
+                  {% else %}1.6.0.5741\
+                  {% endif %}"
 
 iac_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.5.0.18803\
                {% elif sonar_version is version(\"9.6\", \">=\") %}1.51.0.16714\
