@@ -43,8 +43,6 @@ jobs:
           sudo apt-get update
           sudo apt-get install ansible -y
           ansible --version
-      - name: Install jmespath for json_query filter
-        run: sudo apt-get install python3-jmespath -y
       - name: Install galaxy dependencies
         run: ansible-galaxy install -r requirements.yml
       - name: Run playbook
