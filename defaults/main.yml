@@ -275,7 +275,7 @@ build_breaker_epversion: "{% if sonar_version is version(\"7.3\", \">=\") %}2.3.
 
 issueresolver_pversion: 1.0.2
 
-branch_pversion: "{% if sonar_version is version(\"26.2\", \">=\") %}0.0.0\
+branch_pversion: "{% if sonar_version is version(\"26.12\", \">=\") %}0.0.0\
                   {% elif sonar_version is version(\"25.4\", \">=\") %}{{ sonar_version.split('.')[:3] | join('.') }}\
                   {% elif sonar_version is version(\"24.12\", \">=\") %}1.23.0\
                   {% elif sonar_version is version(\"10.6\", \">=\") %}1.22.0\
