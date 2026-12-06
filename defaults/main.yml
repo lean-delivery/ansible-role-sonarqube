@@ -203,8 +203,7 @@ jacoco_pversion: "{% if sonar_version is version(\"26.1\", \">=\") %}1.7.0.5925\
                   {% else %}1.6.0.5741\
                   {% endif %}"
 
-iac_pversion: "{% if sonar_version is version(\"26.3\", \">=\") %}2.6.1.19203\
-               {% elif sonar_version is version(\"24.12\", \">=\") %}2.5.0.18803\
+iac_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.5.0.18803\
                {% elif sonar_version is version(\"9.6\", \">=\") %}1.51.0.16714\
                {% elif sonar_version is version(\"8.9\", \">=\") %}1.16.0.3845\
                {% else %}0.0.0\
@@ -223,8 +222,7 @@ flex_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.18.0.6281\
                 {% else %}2.7.0.2865\
                 {% endif %}"
 
-text_pversion: "{% if sonar_version is version(\"26.3\", \">=\") %}2.41.0.10709\
-                {% elif sonar_version is version(\"24.12\", \">=\") %}2.38.0.10279\
+text_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.38.0.10279\
                 {% elif sonar_version is version(\"9.8\", \">=\") %}2.36.0.10152\
                 {% elif sonar_version is version(\"8.9\", \">=\") %}1.2.0.510\
                 {% else %}0.0.0\
