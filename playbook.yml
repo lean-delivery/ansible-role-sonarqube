@@ -15,3 +15,5 @@
         user:
         password:
         options:
+      sonar_install_optional_plugins: true
+      sonar_restore_profiles: true
