@@ -68,14 +68,11 @@ Requirements
  - **Supported web servers (reverse proxy for https)**
    - nginx 
  - **Supported OS**:
+   - Ubuntu
+     - 18.04 - 24.04 - not covered by tests yet, should work
+     - 26.04
    - CentOS, RHEL
      - 7
-   - Ubuntu
-     - 18.04
-     - 20.04 - not covered by tests yet, should work
-     - 22.04 - not covered by tests yet, should work
-     - 24.04 - not covered by tests yet, should work
-     - 26.04 - not covered by tests yet, should work
 
 Java, database, web server with self-signed certificate should be installed preliminarily. Use following galaxy roles:
   - lean_delivery.java
