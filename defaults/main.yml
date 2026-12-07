@@ -166,7 +166,8 @@ xml_pversion: "{% if sonar_version is version(\"26.1\", \">=\") %}2.20.0.18555\
                {% else %}0.0.0\
                {% endif %}"
 
-python_pversion: "{% if sonar_version is version(\"9.6\", \">=\") %}5.31.0.36502\
+python_pversion: "{% if sonar_version is version(\"26.1\", \">=\") %}5.31.0.36502\
+                  {% elif sonar_version is version(\"9.6\", \">=\") %}5.27.0.35548\
                   {% elif sonar_version is version(\"7.9\", \">=\") %}4.1.0.11333\
                   {% elif sonar_version is version(\"7.0\", \">=\") %}1.14.1.3143\
                   {% else %}0.0.0\
@@ -223,7 +224,8 @@ flex_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.18.0.6281\
                 {% else %}2.7.0.2865\
                 {% endif %}"
 
-text_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.49.0.12346\
+text_pversion: "{% if sonar_version is version(\"26.1\", \">=\") %}2.49.0.12346\
+                {% elif sonar_version is version(\"24.12\", \">=\") %}2.47.0.11983\
                 {% elif sonar_version is version(\"9.8\", \">=\") %}2.36.0.10152\
                 {% elif sonar_version is version(\"8.9\", \">=\") %}1.2.0.510\
                 {% else %}0.0.0\
