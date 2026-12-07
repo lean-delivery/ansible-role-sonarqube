@@ -1,6 +1,6 @@
 ---
 # defaults file for sonarqube
-sonar_version: 26.8.0.126808
+sonar_version: 26.9.0.129388
 
 sonar_binaries_url: https://binaries.sonarsource.com/Distribution
 
@@ -166,7 +166,7 @@ xml_pversion: "{% if sonar_version is version(\"26.1\", \">=\") %}2.20.0.18555\
                {% else %}0.0.0\
                {% endif %}"
 
-python_pversion: "{% if sonar_version is version(\"9.6\", \">=\") %}5.27.0.35548\
+python_pversion: "{% if sonar_version is version(\"9.6\", \">=\") %}5.31.0.36502\
                   {% elif sonar_version is version(\"7.9\", \">=\") %}4.1.0.11333\
                   {% elif sonar_version is version(\"7.0\", \">=\") %}1.14.1.3143\
                   {% else %}0.0.0\
@@ -203,7 +203,7 @@ jacoco_pversion: "{% if sonar_version is version(\"26.1\", \">=\") %}1.7.0.5925\
                   {% else %}1.6.0.5741\
                   {% endif %}"
 
-iac_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.13.0.21933\
+iac_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.16.0.22905\
                {% elif sonar_version is version(\"9.6\", \">=\") %}1.51.0.16714\
                {% elif sonar_version is version(\"8.9\", \">=\") %}1.16.0.3845\
                {% else %}0.0.0\
@@ -222,7 +222,7 @@ flex_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.18.0.6281\
                 {% else %}2.7.0.2865\
                 {% endif %}"
 
-text_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.47.0.11983\
+text_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.49.0.12346\
                 {% elif sonar_version is version(\"9.8\", \">=\") %}2.36.0.10152\
                 {% elif sonar_version is version(\"8.9\", \">=\") %}1.2.0.510\
                 {% else %}0.0.0\
@@ -465,6 +465,7 @@ sonar_excluded_plugins:
   - 'sonar-java-plugin-8.30.0.43910.jar' # 26.6
   - 'sonar-java-plugin-8.34.0.44906.jar' # 26.7
   - 'sonar-java-plugin-8.37.0.45887.jar' # 26.8
+  - 'sonar-java-plugin-8.41.0.47177.jar' # 26.9
 
   - 'sonar-javascript-plugin-4.1.0.6085.jar'
   - 'sonar-javascript-plugin-4.2.0.6476.jar'
@@ -512,6 +513,7 @@ sonar_excluded_plugins:
   - 'sonar-javascript-plugin-12.5.0.41048-multi.jar' # 26.6
   - 'sonar-javascript-plugin-13.1.0.42921-multi.jar' # 26.7
   - 'sonar-javascript-plugin-13.4.0.43982-multi.jar' # 26.8
+  - 'sonar-javascript-plugin-13.8.0.44569-multi.jar' # 26.9
 
   - 'sonar-typescript-plugin-1.7.0.2893.jar'
   - 'sonar-typescript-plugin-1.8.0.3332.jar'
@@ -543,6 +545,7 @@ sonar_excluded_plugins:
   - 'sonar-xml-plugin-2.16.0.7616.jar' # 26.3
   - 'sonar-xml-plugin-2.17.0.7895.jar' # 26.6
   - 'sonar-xml-plugin-2.18.0.7959.jar' # 26.7
+  - 'sonar-xml-plugin-2.19.0.8138.jar' # 26.9
 
   - 'sonar-python-plugin-1.10.0.2131.jar'
   - 'sonar-python-plugin-1.11.0.2473.jar'
@@ -595,6 +598,7 @@ sonar_excluded_plugins:
   - 'sonar-python-plugin-5.23.0.33560.jar' # 26.6
   - 'sonar-python-plugin-5.24.0.34324.jar' # 26.7
   - 'sonar-python-plugin-5.27.0.35548.jar' # 26.8
+  - 'sonar-python-plugin-5.31.0.36502.jar' # 26.9
 
   - 'sonar-kotlin-plugin-1.0.1.965.jar'
   - 'sonar-kotlin-plugin-1.2.1.2009.jar'
@@ -626,6 +630,7 @@ sonar_excluded_plugins:
   - 'sonar-kotlin-plugin-3.5.0.9240.jar' # 26.5
   - 'sonar-kotlin-plugin-3.6.0.9326.jar' # 26.6
   - 'sonar-kotlin-plugin-3.7.0.9514.jar' # 26.7
+  - 'sonar-kotlin-plugin-3.9.0.9809.jar' # 26.9
 
   - 'sonar-css-plugin-1.0.1.508.jar'
   - 'sonar-css-plugin-1.0.2.611.jar'
@@ -683,6 +688,7 @@ sonar_excluded_plugins:
   - 'sonar-php-plugin-3.57.0.15976.jar' # 26.6
   - 'sonar-php-plugin-3.58.0.16263.jar' # 26.7
   - 'sonar-php-plugin-3.59.0.16496.jar' # 26.8
+  - 'sonar-php-plugin-3.60.0.16641.jar' # 26.9
 
   - 'sonar-html-plugin-3.1.0.1615.jar'
   - 'sonar-html-plugin-3.2.0.2082.jar'
@@ -706,6 +712,7 @@ sonar_excluded_plugins:
   - 'sonar-html-plugin-3.26.0.7600.jar' # 26.5
   - 'sonar-html-plugin-3.28.0.8018.jar' # 26.7
   - 'sonar-html-plugin-3.30.0.8241.jar' # 26.8
+  - 'sonar-html-plugin-3.31.0.8334.jar' # 26.9
 
   - 'sonar-jacoco-plugin-1.0.1.143.jar'
   - 'sonar-jacoco-plugin-1.0.2.475.jar'
@@ -748,6 +755,7 @@ sonar_excluded_plugins:
   - 'sonar-iac-plugin-2.10.0.20406.jar' # 26.5
   - 'sonar-iac-plugin-2.12.0.21417.jar' # 26.7
   - 'sonar-iac-plugin-2.13.0.21933.jar' # 26.8
+  - 'sonar-iac-plugin-2.16.0.22905.jar' # 26.9
 
   - 'sonar-config-plugin-1.1.0.185.jar'
   - 'sonar-config-plugin-1.2.0.267.jar'
@@ -784,6 +792,7 @@ sonar_excluded_plugins:
   - 'sonar-text-plugin-2.44.0.11370.jar' # 26.6
   - 'sonar-text-plugin-2.45.0.11557.jar' # 26.7
   - 'sonar-text-plugin-2.47.0.11983.jar' # 26.8
+  - 'sonar-text-plugin-2.49.0.12346.jar' # 26.9
 
   - 'sonar-csharp-plugin-7.15.0.8572.jar'
   - 'sonar-csharp-plugin-8.22.0.31243.jar'
@@ -822,6 +831,7 @@ sonar_excluded_plugins:
   - 'sonar-csharp-plugin-10.27.0.140913.jar' # 26.6
   - 'sonar-csharp-plugin-10.28.0.143324.jar' # 26.7
   - 'sonar-csharp-plugin-10.31.0.145097.jar' # 26.8
+  - 'sonar-csharp-plugin-10.33.0.1635.jar' # 26.9
 
   - 'sonar-vbnet-plugin-7.15.0.8572.jar'
   - 'sonar-vbnet-plugin-8.22.0.31243.jar'
@@ -860,6 +870,7 @@ sonar_excluded_plugins:
   - 'sonar-vbnet-plugin-10.27.0.140913.jar' # 26.6
   - 'sonar-vbnet-plugin-10.28.0.143324.jar' # 26.7
   - 'sonar-vbnet-plugin-10.31.0.145097.jar' # 26.8
+  - 'sonar-vbnet-plugin-10.33.0.1635.jar' # 26.9
 
   - 'sonar-cayc-plugin-2.0.0.334.jar' # 10.1
   - 'sonar-cayc-plugin-2.1.0.500.jar' # 10.2
