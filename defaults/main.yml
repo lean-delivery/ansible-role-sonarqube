@@ -223,7 +223,8 @@ flex_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.18.0.6281\
                 {% else %}2.7.0.2865\
                 {% endif %}"
 
-text_pversion: "{% if sonar_version is version(\"24.12\", \">=\") %}2.49.0.12346\
+text_pversion: "{% if sonar_version is version(\"26.1\", \">=\") %}2.49.0.12346\
+                {% elif sonar_version is version(\"24.12\", \">=\") %}2.47.0.11983\
                 {% elif sonar_version is version(\"9.8\", \">=\") %}2.36.0.10152\
                 {% elif sonar_version is version(\"8.9\", \">=\") %}1.2.0.510\
                 {% else %}0.0.0\
