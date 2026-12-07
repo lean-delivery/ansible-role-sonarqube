@@ -464,7 +464,6 @@ sonar_excluded_plugins:
   - 'sonar-java-plugin-8.29.0.43460.jar' # 26.5
   - 'sonar-java-plugin-8.30.0.43910.jar' # 26.6
   - 'sonar-java-plugin-8.34.0.44906.jar' # 26.7
-  - 'sonar-java-symbolic-execution-plugin-8.16.4.1912.jar' # 26.7
 
   - 'sonar-javascript-plugin-4.1.0.6085.jar'
   - 'sonar-javascript-plugin-4.2.0.6476.jar'
@@ -871,10 +870,6 @@ sonar_excluded_plugins:
   - 'sonar-flex-plugin-2.16.0.6009.jar' # 25.12
   - 'sonar-flex-plugin-2.17.0.6043.jar' # 26.4
   - 'sonar-flex-plugin-2.17.0.6211.jar' # 26.7
-  - 'sonar-go-plugin-1.40.0.6765.jar' # 26.7
-  - 'sonar-ruby-plugin-1.23.1.2494.jar' # 26.7
-  - 'sonar-rust-plugin-1.5.0.2901.jar' # 26.7
-  - 'sonar-scala-plugin-1.23.0.2394.jar' # 26.7
 
 # Override this var to exclude default plugins you don't need
 sonar_default_excluded_plugins: []
