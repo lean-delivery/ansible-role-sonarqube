@@ -15,6 +15,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - sonar_version: '26.9.0.129388'
+            java_major_version: 21
           - sonar_version: '26.8.0.126808'
             java_major_version: 21
           - sonar_version: '26.7.0.124771'
