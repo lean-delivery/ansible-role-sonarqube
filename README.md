@@ -6,7 +6,7 @@ sonarqube role
 
 This role installs SonarQube with extended set of plugins. Playbook example below also uses openJDK, postgreSQL database and nginx web server with enabled https.
 
-See article here: https://lean-delivery.com/2020/02/how-to-add-sonarqube-to-ci-process.html
+See article here: https://solutionshub.epam.com/blog/post/sonarqube-to-the-continuous-integration-process
 
 In addition to default plugins included into SonarQube role could install following recommended plugins:
   - checkstyle-sonar-plugin
@@ -51,11 +51,6 @@ See Jenkins pipeline example here: https://raw.githubusercontent.com/lean-delive
 Requirements
 --------------
 
- - **Supported Ansible versions**:
-   - 5 (2.12) - not covered by tests yet, should work
-   - 6 (2.13)
-   - 7 (2.14)
-   - 8 - 13  - not covered by tests yet, should work
  - **Supported SonarQube versions**:
    - 7.9.6
    - 8.9.10
@@ -73,13 +68,11 @@ Requirements
  - **Supported web servers (reverse proxy for https)**
    - nginx 
  - **Supported OS**:
+   - Ubuntu
+     - 18.04 - 24.04 - not covered by tests yet, should work
+     - 26.04
    - CentOS, RHEL
      - 7
-   - Ubuntu
-     - 18.04
-     - 20.04 - not covered by tests yet, should work
-     - 22.04 - not covered by tests yet, should work
-     - 24.04 - not covered by tests yet, should work
 
 Java, database, web server with self-signed certificate should be installed preliminarily. Use following galaxy roles:
   - lean_delivery.java
